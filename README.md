@@ -56,6 +56,12 @@ The model achieved state-of-the-art performance on the test set of **109 subject
 
 *The system demonstrated high precision and recall across almost all 109 classes, confirming that resting-state EEG is a viable, scalable biometric for large populations.*
 
+### **References**
+1.  **La Rocca, D., Campisi, P., Vegso, B., Cserti, P., Kozmann, G., Babiloni, F., & De Vico Fallani, F.** (2014). *Human Brain Distinctiveness Based on EEG Spectral Coherence Connectivity*. IEEE Transactions on Biomedical Engineering, 61(9), 2406-2412.
+2.  **Thenmoli, M., & Manogar, E.** (2024). *Analysis of EEG Signals Between Motor Imaginary Tasks and Rest Condition for Biometric Application*. International Journal of Integrated Engineering, 16(1), 318-327.
+3.  **Choi, G. Y., Choi, S. I., & Hwang, H. J.** (2018). *Individual identification based on resting-state EEG*. In 2018 6th International Conference on Brain-Computer Interface (BCI) (pp. 1-4). IEEE.
+4.  **Schalk, G., McFarland, D.J., Hinterberger, T., Birbaumer, N., & Wolpaw, J.R.** (2004). *BCI2000: A General-Purpose Brain-Computer Interface (BCI) System*. IEEE Transactions on Biomedical Engineering, 51(6), 1034-1043.
+
 ## 🛠️ Dependencies
 
 To run this project, you need the following Python libraries:
